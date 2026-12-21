@@ -6,6 +6,8 @@ Scores are calculated from the text, not guessed by a model. The chat is not all
 
 The sample data (Alex Rivera and three postings) is fictional.
 
+**Demo video:** [Watch the 5-minute demo walkthrough on Google Drive](https://drive.google.com/file/d/1I6NiiKZhH9gtmJgSbniOvXsRk10UHacD/view?usp=drivesdk)
+
 ![Fit scores for the sample resume against three jobs](docs/screenshots/01-fit-matrix.png)
 
 ## Quick start
